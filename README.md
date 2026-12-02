@@ -59,8 +59,6 @@ Validate the HTML and CSS code and execute the web application in Localhost.
     </body>
 </html>
 ```
-
-
 ## OUTPUT
 
 ![alt text](<Screenshot 2026-12-02 202551.png>)
